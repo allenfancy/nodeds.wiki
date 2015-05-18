@@ -1,0 +1,24 @@
+这是一个简易的nodejs项目:
+package.json中的代码
+{
+  "name": "nodeds",
+  "version": "0.0.0",
+  "description": "Test",
+  "main": "app.js",
+  "dependencies": {
+      "express": "~3.4.8",
+      "express-session": "~1.9.3",
+      "body-parser": "~1.10.0",
+      "multer": "~0.1.6",
+      "path": "~0.4.9",
+      "mongoose": "~3.8.1",
+     "ejs": "~0.8.5"
+  }
+}
+参数详解:
+name:项目的名称
+version:项目的版本
+main:项目启动的页面
+dependencies:添加项目的一些依赖
+
+
